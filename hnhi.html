@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hạnh Nhi Lương | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .typewriter-cursor::after {
+            content: '|';
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .grid-bg {
+            background-image: linear-gradient(to right, #80808012 1px, transparent 1px),
+                              linear-gradient(to bottom, #80808012 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(ellipse 60% 50% at 50% 0%, #000 70%, transparent 100%);
+        }
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold text-blue-700 tracking-tighter">HN.LUONG</span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#home" class="hover:text-blue-700 transition">Home</a>
+                <a href="#about" class="hover:text-blue-700 transition">About</a>
+                <a href="#contact" class="hover:text-blue-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0 grid-bg"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center fade-in-up" id="hero-content">
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4 tracking-tight">
+                Hi, I'm <span class="text-blue-700">Hạnh Nhi Lương</span>
+            </h1>
+            <div class="h-10 md:h-12 mb-6 text-xl md:text-2xl font-medium text-slate-600">
+                <span id="typewriter" class="typewriter-cursor"></span>
+            </div>
+            <p class="max-w-2xl mx-auto text-lg text-slate-500 mb-10">
+                Passionate about global markets, data-driven analysis, and creating value through strategic thinking.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <a href="#" class="px-8 py-3 bg-blue-700 text-white rounded-full font-medium flex items-center gap-2 hover:bg-blue-800 transition shadow-lg shadow-blue-200">
+                    <i data-lucide="download" class="w-5 h-5"></i> Download CV
+                </a>
+                <a href="#about" class="px-8 py-3 border border-slate-200 text-slate-700 rounded-full font-medium flex items-center gap-2 hover:bg-slate-50 transition">
+                    View My Work <i data-lucide="external-link" class="w-5 h-5"></i>
+                </a>
+            </div>
+            
+            <div class="mt-16 max-w-3xl mx-auto p-6 bg-white/50 backdrop-blur-sm border border-slate-100 rounded-2xl shadow-sm">
+                <p class="text-slate-600 leading-relaxed italic italic text-sm md:text-base">
+                   "As an IBE student, I bring strong analytical thinking, a proactive learning mindset, and the ability to quickly adapt to new challenges. I am committed to continuously developing my professional knowledge."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 fade-in-up">The Academic Journey</h2>
+            
+            <div class="grid md:grid-cols-2 gap-16">
+                <!-- Timeline -->
+                <div class="space-y-8 fade-in-up">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center gap-2">
+                        <i data-lucide="award" class="text-blue-700"></i> Education & Certifications
+                    </h3>
+                    <div class="relative pl-8 border-l-2 border-blue-200 pb-8">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 bg-blue-700 rounded-full"></div>
+                        <span class="text-sm font-bold text-blue-700">2023 - Present</span>
+                        <h4 class="text-lg font-bold">Foreign Trade University (FTU)</h4>
+                        <p class="text-slate-500 text-sm">Major in International Business Economics</p>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-blue-200 pb-8">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 bg-blue-700 rounded-full"></div>
+                        <span class="text-sm font-bold text-blue-700">2024</span>
+                        <h4 class="text-lg font-bold">IELTS 7.0</h4>
+                        <p class="text-slate-500 text-sm">High proficiency in academic English</p>
+                    </div>
+                    <div class="relative pl-8 border-l-2 border-blue-200">
+                        <div class="absolute -left-[9px] top-0 w-4 h-4 bg-blue-700 rounded-full"></div>
+                        <span class="text-sm font-bold text-blue-700">2023 - 2024</span>
+                        <h4 class="text-lg font-bold">HSK 5 & MOS</h4>
+                        <p class="text-slate-500 text-sm">Chinese Proficiency & Microsoft Office Specialist</p>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div class="space-y-8 fade-in-up">
+                    <h3 class="text-xl font-semibold mb-6">Skills & Philosophy</h3>
+                    <div class="grid gap-4">
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <span class="font-bold text-blue-700 block mb-2">Hard Skills</span>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">Market Research</span>
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">Data Analysis</span>
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">Trade Finance</span>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-white rounded-xl shadow-sm border border-slate-100">
+                            <span class="font-bold text-blue-700 block mb-2">Tools</span>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">Excel</span>
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">PowerBI</span>
+                                <span class="px-3 py-1 bg-blue-50 text-blue-700 text-xs rounded-md">Canva</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-blue-900 text-white rounded-2xl shadow-lg">
+                        <h4 class="font-bold mb-2">Philosophy</h4>
+                        <p class="text-blue-100 text-sm leading-relaxed">
+                            I approach logistics with a mindset of discipline, adaptability, and continuous improvement. I strive to become a dependable contributor in dynamic business environments.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-3xl font-bold mb-4">Let's Connect</h2>
+                <p class="text-slate-500">Open to internship opportunities and collaborations.</p>
+            </div>
+            <div class="grid md:grid-cols-5 gap-12 fade-in-up">
+                <div class="md:col-span-2 space-y-6">
+                    <h4 class="font-bold">Contact Info</h4>
+                    <a href="mailto:nhi605101@gmail.com" class="flex items-center gap-3 text-slate-600 hover:text-blue-700 transition">
+                        <i data-lucide="mail" class="w-5 h-5"></i> nhi605101@gmail.com
+                    </a>
+                    <a href="https://www.linkedin.com/in/hạnh-nhi-lương-0b46743b4/" target="_blank" class="flex items-center gap-3 text-slate-600 hover:text-blue-700 transition">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn Profile
+                    </a>
+                    <button class="w-full mt-4 py-3 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition flex justify-center items-center gap-2">
+                        <i data-lucide="download" class="w-5 h-5"></i> Download Resume
+                    </button>
+                </div>
+                <div class="md:col-span-3">
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Name" class="w-full p-3 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-700">
+                        <input type="email" placeholder="Email" class="w-full p-3 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-700">
+                        <textarea placeholder="Message" rows="4" class="w-full p-3 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-700"></textarea>
+                        <button class="w-full p-3 bg-blue-700 text-white rounded-lg font-bold hover:bg-blue-800 transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-slate-400 text-xs border-t border-slate-100">
+        © 2025 Hanh Nhi Luong. Created for International Business Economics Portfolio.
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Typewriter Effect
+        const textElement = document.getElementById('typewriter');
+        const phrases = ["International Business Economics Student", "Future Global Trade Professional", "Analytical Strategist"];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                typeSpeed = 2000; // Pause at end
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        // Scroll Reveal Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+        // Start Typewriter
+        window.onload = () => {
+            type();
+            document.getElementById('hero-content').classList.add('visible');
+        };
+    </script>
+</body>
+</html>
